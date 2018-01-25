@@ -3,5 +3,5 @@ The self deposit form has dropdown menus that call on authorities both local and
 ## Adding an external authority
 (like MeSH)
 
-## Updating local authorities 
+## Updating a local authority
 (like Department, Degrees and Schools, License) 
