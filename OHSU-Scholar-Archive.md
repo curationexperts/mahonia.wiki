@@ -6,12 +6,6 @@ OHSU Scholar Archive is a repository for the scholarly and creative work of Oreg
 
 ## Shibboleth Authentication (Bess) 
 
-## Handle & DOI Registration (Shanita & Tom)
-- DataCite 
-- Registering a DataCite Account
-- Updating DataCite Credentials
-- Tom's documentation - 
-
 ## Background Jobs (Bess)
 - Sidekiq 
 - Error Detection & Honeybadger
