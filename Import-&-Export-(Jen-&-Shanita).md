@@ -18,6 +18,11 @@ The Mahonia Importer is a command-line operation, optimized for efficiency and s
 
 2. Edit [the application's .env file](https://github.com/curationexperts/mahonia/blob/master/.env#L8) with the directory in which all source files referenced in the .csv are located.
 
+3. As the user the application runs as, run the Rake task `mahonia:import:bepress_csv` with the location of the .csv file as the `filename` argument. Like this:
+```ruby
+  bundle exec rake mahonia:import:bepress_csv['/home/user/example.csv'] 
+[See this page for varying ways to supply arguments to Rake tasks](http://cobwwweb.com/4-ways-to-pass-arguments-to-a-rake-task)
+```
 
 
 
