@@ -5,7 +5,3 @@ OHSU Scholar Archive is a repository for the scholarly and creative work of Oreg
 - CapDeploy 
 
 ## Shibboleth Authentication (Bess) 
-
-## Background Jobs (Bess)
-- Sidekiq 
-- Error Detection & Honeybadger
