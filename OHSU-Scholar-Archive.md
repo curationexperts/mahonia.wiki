@@ -5,15 +5,7 @@ OHSU Scholar Archive is a repository for the scholarly and creative work of Oreg
 - CapDeploy 
 
 ## Shibboleth Authentication (Bess) 
--
 
-## Import & Export (Jen & Shanita)
-Arising from the need to have a central, comprehensive baseline for object import, the [Darlingtonia](http://www.rubydoc.info/gems/darlingtonia) Importer was born. Darlingtonia is primarily intended for use in a Hyrax project. Detailed implementation instructions can be found at the above URL.
-
-- Batch metadata import 
-- Batch file import
-- Importing supplemental files
-- Error handling 
 
 ## Adding & Updating Vocabularies (Tom & Jamie)
 The self deposit form has dropdown menus that call on authorities both local and external. The 'Subject' input has been configured to pull in Medical Subject Heading (or [MeSH](https://id.nlm.nih.gov/mesh/)) terms.
