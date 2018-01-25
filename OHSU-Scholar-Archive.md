@@ -16,7 +16,7 @@ OHSU Scholar Archive is a repository for the scholarly and creative work of Oreg
 - Importing supplemental files
 - Error handling 
 
-## Adding/Updating Vocabularies (Tom & Jamey)
+## Adding/Updating Vocabularies (Tom & Jamie)
 - Adding an external authority (like MeSH)
 - Updating Department, Degrees and Schools, License 
 
