@@ -1,1 +1,13 @@
-Welcome to the mahonia wiki!
+## About OHSU Scholar Archive
+OHSU Scholar Archive is a repository for the scholarly and creative work of Oregon Health & Science University. Developed on Hyrax 2.x it serves the university community with a platform for publishing and accessing content produced by students, faculty, and staff. The following subheading provide documentation for various aspects of the software.
+
+- **Deployment (Bess)**
+- **Shibboleth Authentication (Bess)**
+- **Admin Dashboard**
+- **Import & Export (Jen & Shanita)**
+- **Adding & Updating Vocabularies (Tom & Jamie)**
+- **Handle & DOI Registration (Shanita & Tom)**
+- **Background Jobs (Bess)**
+- **Design/Navigation (Shanita)**
+
+
