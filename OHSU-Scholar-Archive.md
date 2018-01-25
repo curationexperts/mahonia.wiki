@@ -7,8 +7,9 @@ OHSU Scholar Archive is a repository for the scholarly and creative work of Oreg
 ## Shibboleth Authentication (Bess) 
 - 
 
-## Admin Dashboard (Shanita)
-- http://samvera.github.io/whats-new.html
+## Admin Dashboard
+OHSU Scholar Archive serves as a discovery portal for students and researchers. The software, however, is designed with the library administrator in mind. The Admin Dashboard is the interface through which admins will carry out their work. A comprehensive over view of the dashboard exists at Samvera.GitHub.io, a product of the Samvera Documentation Working Group. Click here to read the [Admin Dashboard Overview](http://samvera.github.io/whats-new.html).
+
 
 ## Import/Export (Jen)
 - Batch metadata import - Darlingtonia 
