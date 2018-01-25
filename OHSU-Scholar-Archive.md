@@ -9,7 +9,3 @@ OHSU Scholar Archive is a repository for the scholarly and creative work of Oreg
 ## Background Jobs (Bess)
 - Sidekiq 
 - Error Detection & Honeybadger
-
-## Design/Navigation (Shanita) 
-- Changing the main header image
-- Populating sub-pages 
