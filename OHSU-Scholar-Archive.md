@@ -20,7 +20,7 @@ Arising from the need to have a central, comprehensive baseline for object impor
 - Error handling 
 
 ## Adding & Updating Vocabularies (Tom & Jamie)
-The self deposit form has dropdown menus that call on authorities both local and external. The 'Subject' input has been configured to access MeSH terms.
+The self deposit form has dropdown menus that call on authorities both local and external. The 'Subject' input has been configured to pull in Medical Subject Heading (or [MeSH](https://id.nlm.nih.gov/mesh/)) terms.
 - Adding an external authority (like MeSH)
 - Updating Department, Degrees and Schools, License 
 
