@@ -4,7 +4,7 @@ OHSU Scholar Archive is a repository for the scholarly and creative work of Oreg
 - **Deployment (Bess)**
 - [Backup and Restoration](https://github.com/curationexperts/mahonia/wiki/Backup-and-Restoration)
 - **Shibboleth Authentication (Bess)**
-- **Admin Dashboard**
+- [Admin Dashboard](https://github.com/curationexperts/mahonia/wiki/Admin-Dashboard)
 - **Import & Export (Jen & Shanita)**
 - **Adding & Updating Vocabularies (Tom & Jamie)**
 - **Handle & DOI Registration (Shanita & Tom)**
