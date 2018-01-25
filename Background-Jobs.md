@@ -1,1 +1,3 @@
-test
+## Sidekiq 
+
+## Error Detection & Honeybadger
