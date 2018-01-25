@@ -6,12 +6,6 @@ OHSU Scholar Archive is a repository for the scholarly and creative work of Oreg
 
 ## Shibboleth Authentication (Bess) 
 
-
-## Adding & Updating Vocabularies (Tom & Jamie)
-The self deposit form has dropdown menus that call on authorities both local and external. The 'Subject' input has been configured to pull in Medical Subject Heading (or [MeSH](https://id.nlm.nih.gov/mesh/)) terms.
-- Adding an external authority (like MeSH)
-- Updating Department, Degrees and Schools, License 
-
 ## Handle & DOI Registration (Shanita & Tom)
 - DataCite 
 - Registering a DataCite Account
