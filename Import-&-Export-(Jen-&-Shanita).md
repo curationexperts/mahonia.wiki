@@ -11,3 +11,13 @@ The Mahonia Importer is a command-line operation, optimized for efficiency and s
 - The format (well-formedness) of a .csv file
 - The presence of data in each row
 - The title and file_name properties in each row
+
+#### How to use it
+
+1. Edit [the application's .env file](https://github.com/curationexperts/mahonia/blob/master/.env#L6-L7) with the appropriate Mahonia user credentials. 
+
+2. Edit [the application's .env file](https://github.com/curationexperts/mahonia/blob/master/.env#L8) with the directory in which all source files referenced in the .csv are located.
+
+
+
+
