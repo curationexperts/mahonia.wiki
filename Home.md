@@ -9,6 +9,6 @@ OHSU Scholar Archive is a repository for the scholarly and creative work of Oreg
 - [Adding and Updating Vocabularies](https://github.com/curationexperts/mahonia/wiki/Adding-and-Updating-Vocabularies) - (Tom & Jamie)
 - [Handle and DOI Registration](https://github.com/curationexperts/mahonia/wiki/Handle-and-DOI-Registration) - (Tom & Shanita)
 - [Background Jobs](https://github.com/curationexperts/mahonia/wiki/Background-Jobs) - (Bess)
-- **Design and Navigation (Shanita)**
+- [Design and Navigation](https://github.com/curationexperts/mahonia/wiki/Design-and-Navigation) - (Shanita & Jamie)
 
 
