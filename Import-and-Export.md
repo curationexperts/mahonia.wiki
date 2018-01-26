@@ -27,7 +27,7 @@ See this page for [varying ways to supply arguments to Rake tasks](http://cobwww
 
 ## Batch import: metadata and files 
 
-The Importer expects a csv's row to contain all of the information its new ETD requires, including certain BePress metadata properties like title, publication date, subject, degree name, as well as its files and embargo dates, where appropriate. The Importer will ingest files from its configured file_path. 
+The Importer expects a csv's row to contain all of the information its new ETD requires, including certain BePress metadata properties like title, publication date, subject, degree name, as well as its files and embargo dates, where appropriate. The Importer will ingest files from its configured `IMPORTER_FILE_PATH`. 
 
 A csv can contain multiple rows. An ETD will be created for each valid row; multiple rows will create a batch import. 
 
