@@ -1,1 +1,3 @@
-test
+Mahonia is configured to authenticate against shibboleth in production, once the Shibboleth branch ([here](https://github.com/curationexperts/mahonia/pull/274)) is merged. This configuration has been scripted in an ansible role called `shibboleth-sp` in [the ohsu-cm github repository](https://github.com/curationexperts/ohsu-cm). 
+
+The OHSU systems have been built to authenticate against the DCE shibboleth server. In order to change them over to authenticate against the OHSU shibboleth system, you'll need to re-run the `shibboleth-sp` ansible task against the relevant systems, after updating the appropriate shibboleth hostname variable. More complete instructions are available in the README of the ohsu-cm repository.
