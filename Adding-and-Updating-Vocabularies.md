@@ -4,4 +4,16 @@ The self deposit form has dropdown menus that call on authorities both local and
 (like MeSH) OHSU expressed interest in learning how to add AAT, FAST, and LCNAF.
 
 ## Updating a local authority
-(like Department, Degrees and Schools, License) 
+
+Local authorities are maintained using [YAML](www.yaml.org/start.html) files stored in `config/authorities`. Each file in this directory represents a local authority, and its contents specify the list of terms. As of the `v1.0.0` release of `mahonia`, there are seven local authorities:
+
+  - `degree.yml`
+  - `department.yml`
+  - `institution.yml`
+  - `licenses.yml`
+  - `resource_types.yml`
+  - `rights_statements.yml`
+  - `schools.yml`
+
+Two of these (`rights_statements.yml` and `licenses.yml`) are largely unaltered from the versions shipped with Hyrax `v2.0.0`. The remainder are highly customized (`resource_types.yml`) or unique to the OHSU context.
+
