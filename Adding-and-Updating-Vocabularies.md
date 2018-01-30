@@ -24,14 +24,14 @@ To add a new term to an existing vocabulary, add a new term entry to the configu
 ```yaml
 terms:
 -  id: AN ID FOR MY NEW SCHOOL
-   term: MY NEW SCHOOL                                                                                                                                                                                                                                                                          
--  id: School of Dentistry                                                                                                                                                                                                                                                      
-   term: School of Dentistry                                                                                                                                                                                                                                                    
--  id: School of Medicine                                                                                                                                                                                                                                                       
-   term: School of Medicine                                                                                                                                                                                                                                                     
--  id: School of Nursing                                                                                                                                                                                                                                                        
-   term: School of Nursing                                                                                                                                                                                                                                                      
--  id: School of Public Health                                                                                                                                                                                                                                                  
+   term: MY NEW SCHOOL
+-  id: School of Dentistry
+   term: School of Dentistry
+-  id: School of Medicine
+   term: School of Medicine
+-  id: School of Nursing
+   term: School of Nursing
+-  id: School of Public Health
    term: School of Public Health
 ```
 
@@ -42,6 +42,6 @@ terms:
 -  id: AN ID FOR MY NEW SCHOOL
    term: MY NEW SCHOOL
    active: false                                                                                                                                                                                                                                                                      
--  id: School of Dentistry                                                                                                                                                                                                                                                      
-   term: School of Dentistry                                                                                                                                                                                                                                                    
+-  id: School of Dentistry
+   term: School of Dentistry
 ```
