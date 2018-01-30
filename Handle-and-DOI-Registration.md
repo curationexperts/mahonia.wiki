@@ -1,6 +1,8 @@
-## Registering a DataCite Account
+
 
 ## Updating DataCite Credentials
+
+
 
 ## DOI Error Handling and Job Retries
 Errors sometimes happen in DOI registration job processing. In the normal case, our strategy for handling these errors is to allow them to pass through to the job queue backend (`http://mahonia.example.com/sidekiq`), where they can be automatically retried.
