@@ -11,6 +11,6 @@ OHSU Scholar Archive is a repository for the scholarly and creative work of Oreg
 - [DOI Registration](https://github.com/curationexperts/mahonia/wiki/DOI-Registration)
 - [Background Jobs](https://github.com/curationexperts/mahonia/wiki/Background-Jobs)
 - [Error Detection](Error-Detection)
-- [Design Settings](https://github.com/curationexperts/mahonia/wiki/Design-Settings) - (Shanita & Jamie)
+- [Design Settings](https://github.com/curationexperts/mahonia/wiki/Design-Settings) - in progress
 
 
